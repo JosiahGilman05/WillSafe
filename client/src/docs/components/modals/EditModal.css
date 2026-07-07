@@ -1,0 +1,13 @@
+.edit-modal {
+    width: 600px;
+    max-width: 90vw;
+
+    height: 600px;
+    max-height: 90vw;
+
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+}
